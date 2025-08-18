@@ -1,1 +1,1 @@
-# next-sample-page
+# sample next project
